@@ -1,0 +1,121 @@
+.footer {
+  background-color: #212236;
+  color: #ffffff;
+  padding: 40px 20px 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin-top: 200px;
+  animation: fadeInUp 1.2s ease;
+  border-top: 2px solid #00ec87;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 40px;
+  transition: all 0.3s ease-in-out;
+}
+
+.footer-about,
+.footer-links,
+.footer-contact {
+  max-width: 400px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.footer-about:hover,
+.footer-links:hover,
+.footer-contact:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0, 236, 135, 0.2);
+}
+
+.footer h3 {
+  font-size: 1.4rem;
+  margin-bottom: 15px;
+  color: #00ec87;
+  position: relative;
+}
+
+.footer h3::after {
+  content: '';
+  position: absolute;
+  width: 40px;
+  height: 2px;
+  background: #00ec87;
+  bottom: -5px;
+  left: 0;
+  transition: width 0.3s;
+}
+
+.footer h3:hover::after {
+  width: 100px;
+}
+
+.footer p,
+.footer li {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #e0e0e0;
+  transition: color 0.3s ease;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li a {
+  color: #ffffff;
+  text-decoration: none;
+  display: inline-block;
+  padding: 4px 0;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.footer-links li a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  height: 2px;
+  width: 0%;
+  background-color: #00ec87;
+  transition: width 0.3s;
+}
+
+.footer-links li a:hover {
+  color: #00ec87;
+  transform: translateX(3px);
+}
+
+.footer-links li a:hover::after {
+  width: 100%;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  border-top: 1px solid #444;
+  padding-top: 10px;
+  font-size: 0.9rem;
+  color: #aaa;
+  animation: fadeIn 2s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}

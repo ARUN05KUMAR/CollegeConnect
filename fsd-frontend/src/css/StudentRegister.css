@@ -1,0 +1,100 @@
+.student-register-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  max-width: 600px;
+  margin: 60px auto;
+  padding: 36px;
+  background: linear-gradient(145deg, #1c1d2e, #212236);
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
+  color: #ffffff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  animation: slideInFade 0.6s ease forwards;
+}
+
+.student-register-form label {
+  font-weight: 700;
+  color: #e0ffe8;
+  font-size: 1rem;
+  user-select: none;
+  transition: color 0.3s ease;
+}
+
+.student-register-form input,
+.student-register-form select {
+  padding: 14px 16px;
+  font-size: 16px;
+  border: 2px solid #00ec87;
+  border-radius: 8px;
+  background-color: #2e2f4b;
+  color: #d0ffd6;
+  transition: border-color 0.4s ease, background-color 0.4s ease, box-shadow 0.3s ease, color 0.4s ease;
+  box-shadow: inset 0 0 6px transparent;
+}
+
+.student-register-form input::placeholder {
+  color: #7f8c8d;
+  transition: color 0.3s ease;
+}
+
+.student-register-form input:focus,
+.student-register-form select:focus {
+  outline: none;
+  border-color: #00f38c;
+  background-color: #3a3b62;
+  color: #a8ffd3;
+  box-shadow: 0 0 12px #00f38caa;
+}
+
+.student-register-form input:not(:placeholder-shown),
+.student-register-form select:valid {
+  color: #00ec87;
+}
+
+.student-register-form input:hover,
+.student-register-form select:hover {
+  box-shadow: 0 0 8px #00ec87bb;
+  border-color: #00f38c;
+}
+
+.student-register-form button {
+  margin-top: 24px;
+  padding: 14px 0;
+  background-color: #00ec87;
+  color: #212236;
+  font-weight: 700;
+  font-size: 18px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.student-register-form button:hover {
+  background-color: #00c776;
+  transform: scale(1.05);
+  box-shadow: 0 8px 22px rgba(0, 199, 118, 0.7);
+}
+
+/* Slide & fade animation on form load */
+@keyframes slideInFade {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive tweaks */
+@media (max-width: 620px) {
+  .student-register-form {
+    margin: 30px 15px;
+    padding: 24px;
+  }
+  .student-register-form button {
+    font-size: 16px;
+  }
+}

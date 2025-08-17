@@ -1,0 +1,70 @@
+.ep-container {
+  background-color: #121212;
+  color: #f1f1f1;
+  padding: 2rem;
+  max-width: 900px;
+  margin: 2rem auto;
+  margin-top: 150px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0, 255, 160, 0.4);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.ep-title {
+  text-align: center;
+  color: #00ec87;
+  margin-bottom: 1.5rem;
+}
+
+.ep-image {
+  display: block;
+  width: 100%;
+  max-height: 700px;
+  object-fit: contain;
+  border-radius: 10px;
+  margin: 0 auto 2rem;
+  box-shadow: 0 0 12px rgba(0, 255, 160, 0.3);
+}
+
+.ep-section {
+  margin-bottom: 2rem;
+  padding: 1rem;
+  background-color: #1e1e2e;
+  border-radius: 10px;
+}
+
+.ep-section-title {
+  color: #00ec87;
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid #00ec87;
+  padding-bottom: 4px;
+}
+
+.ep-section p {
+  margin: 6px 0;
+  font-size: 0.95rem;
+}
+
+.ep-section a {
+  color: #00ffa1;
+  text-decoration: underline;
+}
+
+.ep-section a:hover {
+  color: #00ffcc;
+}
+
+.ep-link {
+  display: inline-block;
+  margin-top: 8px;
+  color: #00ec87;
+  font-weight: bold;
+  text-decoration: none;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.ep-link:hover {
+  color: #00ffbf;
+  transform: scale(1.03);
+}

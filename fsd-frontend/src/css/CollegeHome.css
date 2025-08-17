@@ -1,0 +1,40 @@
+.event-page-container {
+  padding: 20px;
+}
+
+.add-event-button {
+  background-color: #007bff;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.event-form-container {
+  margin-top: 20px;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.event-form label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.event-form input {
+  width: 100%;
+  padding: 6px;
+  margin-top: 4px;
+}
+
+.form-buttons {
+  margin-top: 20px;
+}
+
+.form-buttons button {
+  margin-right: 10px;
+  padding: 8px 12px;
+}

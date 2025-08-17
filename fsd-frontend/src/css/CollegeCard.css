@@ -1,0 +1,49 @@
+.cc-college-card {
+  background-color: #1c1e2a;
+  border-radius: 12px;
+  padding: 0.8rem 1rem;
+  box-shadow: 0 0 6px #00ec87aa;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease, transform 0.3s ease;
+  cursor: pointer;
+  display: flex;
+  align-items: center;  /* horizontal alignment */
+  user-select: none;
+  color: #fff;
+  width: 320px;  /* wider horizontal container */
+  gap: 1rem;
+}
+
+.cc-college-card:hover {
+  background-color: #171f1c;
+  box-shadow: 0 0 18px #00ec87cc;
+  transform: scale(1.03);
+}
+
+.cc-college-card:active {
+  transform: scale(0.98);
+  box-shadow: 0 0 12px #00c870cc;
+}
+
+/* College logo on the left, circular */
+.cc-college-pic {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+  border-radius: 50%;
+  flex-shrink: 0;
+  background-color: #fff;
+  transition: filter 0.3s ease;
+}
+
+.cc-college-card:hover .cc-college-pic {
+  filter: drop-shadow(0 0 6px #00ec87);
+}
+
+/* College name text, aligned vertically center */
+.cc-college-name {
+  font-size: 1.1rem;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}

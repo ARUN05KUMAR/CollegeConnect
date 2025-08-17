@@ -1,0 +1,127 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100vw;
+  height: 100px;
+  padding: 10px 20px;
+  padding-left: 5px;
+  background-color: #212236;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  transition: background-color 0.4s ease, box-shadow 0.4s ease;
+}
+
+.header:hover {
+  background-color: #1a1b2d;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4);
+}
+
+.left-section {
+  margin-left: 10px;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin-right: 550px;
+}
+
+.logo, .WebName {
+  margin-left: 30px;
+  height: 80px;
+  border-radius: 40px;
+  width: auto;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.logo:hover, .WebName:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 8px #00ec87;
+}
+
+.searchbar {
+  margin-left: 60px;
+  width: 350px;
+  height: 30px;
+  padding: 4px 10px;
+  font-size: 15px;
+  background-color: #ffffff;
+  border: 2px solid #00ec87;
+  border-radius: 15px;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.searchbar:focus {
+  border-color: #00c770;
+  box-shadow: 0 0 8px #00ec87;
+}
+
+.searchbar::placeholder {
+  color: rgb(151, 148, 148);
+  font-size: 17px;
+}
+
+.navbar {
+  display: flex;
+  gap: 30px;
+  margin-right: 25px;
+}
+
+.button {
+  background-color: #00ec87;
+  color: #212236;
+  padding: 7px 15px;
+  border: none;
+  border-radius: 17px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 5px rgba(0, 236, 135, 0.4);
+}
+
+.button:hover {
+  background-color: #212236;
+  color: #00ec87;
+  box-shadow: 0 0 10px #00ec87;
+  transform: scale(1.05);
+}
+
+.auth-buttons {
+  display: flex;
+  gap: 10px;
+  margin-right: 25px;
+}
+
+.login, .register {
+  padding: 7px 20px;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.login {
+  background-color: rgb(10, 131, 217);
+  color: #ffffff;
+}
+
+.login:hover {
+  background-color: rgb(77, 172, 240);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(10, 131, 217, 0.3);
+}
+
+.register {
+  background-color: rgb(6, 104, 56);
+  color: #ffffff;
+}
+
+.register:hover {
+  background-color: rgb(11, 194, 105);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(11, 194, 105, 0.3);
+}

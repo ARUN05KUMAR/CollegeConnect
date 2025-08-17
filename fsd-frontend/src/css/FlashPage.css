@@ -1,0 +1,130 @@
+.flash-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  text-align: center;
+  padding: 20px;
+  background-color: #212236; /* Dark background */
+  color: #ffffff;
+  animation: fadeIn 0.6s ease-in;
+}
+
+.flash-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #212236;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.logo {
+  height: 150px;
+  width: auto;
+  border-radius: 40px;
+  margin-bottom: 70px;
+  animation: pulse 2.5s infinite ease-in-out;
+  transition: transform 0.3s ease;
+}
+
+.logo:hover {
+  transform: scale(1.05);
+}
+
+.flash-heading {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #ffffff;
+  text-align: center;
+  margin-top: 0;
+  margin-bottom: 30px;
+  animation: fadeInDown 0.8s ease-out;
+}
+
+.flash-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.flash-btn {
+  padding: 12px 24px;
+  font-size: 16px;
+  background-color: #00ec87;
+  color: #212236;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  min-width: 140px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 236, 135, 0.3);
+  position: relative;
+  overflow: hidden;
+}
+
+.flash-btn::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -75%;
+  width: 50%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.15);
+  transform: skewX(-25deg);
+  transition: left 0.5s ease;
+}
+
+.flash-btn:hover::after {
+  left: 130%;
+}
+
+.flash-btn:hover {
+  background-color: #00c776;
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 6px 20px rgba(0, 236, 135, 0.5);
+}
+
+.flash-btn:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(0, 236, 135, 0.4);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.98); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .flash-heading {
+    font-size: 1.6rem;
+  }
+
+  .flash-btn {
+    width: 100%;
+    font-size: 15px;
+  }
+
+  .logo {
+    height: 120px;
+    margin-bottom: 50px;
+  }
+}

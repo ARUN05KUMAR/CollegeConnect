@@ -1,0 +1,107 @@
+/* Container for all event sections */
+.upcoming-events {
+  padding: 40px 30px;
+  background-color: #212236;
+  color: #ffffff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  animation: fadeSlideIn 0.4s ease;
+}
+
+/* Flash section (can use for banner or highlight later) */
+.event-flash {
+  background: linear-gradient(135deg, #2e2f4b, #383958);
+  color: #00ec87;
+  padding: 20px;
+  text-align: center;
+  font-size: 1.2rem;
+  font-weight: 600;
+  box-shadow: 0 4px 15px rgba(0, 236, 135, 0.2);
+  border-radius: 10px;
+  margin: 30px;
+}
+
+/* Each event category block */
+.upcoming-events > div {
+  margin-bottom: 50px;
+  padding: 25px;
+  background-color: #2e2f4b;
+  border-radius: 12px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease;
+}
+
+.upcoming-events > div:hover {
+  transform: translateY(-5px);
+}
+
+/* Category title */
+.upcoming-events h3 {
+  font-size: 1.6rem;
+  color: #00ec87;
+  margin-bottom: 15px;
+  border-left: 5px solid #00ec87;
+  padding-left: 12px;
+  text-shadow: 0 0 4px #00ec87aa;
+}
+
+/* Message for empty or loading */
+.upcoming-events p {
+  color: #cccccc;
+  font-style: italic;
+  margin-left: 10px;
+}
+
+/* Event list */
+.upcoming-events ul {
+  list-style: none;
+  padding-left: 0;
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding: 10px 0;
+}
+
+.upcoming-events ul::-webkit-scrollbar {
+  height: 8px;
+}
+
+.upcoming-events ul::-webkit-scrollbar-thumb {
+  border-radius: 4px;
+}
+
+/* Link styling */
+.upcoming-events a {
+  text-decoration: none;
+  color: inherit;
+  transition: all 0.2s ease-in-out;
+}
+
+.upcoming-events a:hover {
+  transform: scale(1.02);
+  text-shadow: 0 0 6px #00ec87aa;
+}
+
+/* Animation */
+@keyframes fadeSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  .upcoming-events {
+    padding: 20px 16px;
+  }
+
+  .event-flash {
+    margin: 20px;
+    font-size: 1rem;
+  }
+}

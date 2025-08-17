@@ -1,0 +1,96 @@
+.vc-container {
+  background-color: #1c1e2a;
+  color: #ffffff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 0 12px #00ec87aa;
+  width: 3050px;
+  margin: 0 auto;
+  margin-top: 300px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.vc-header {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+.vc-logo {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: contain;
+  background-color: #fff;
+  padding: 6px;
+  box-shadow: 0 0 8px #00ec87;
+}
+
+.vc-title {
+  font-size: 1.8rem;
+  color: #00ec87;
+}
+
+.vc-info-section {
+  margin-bottom: 2rem;
+}
+
+.vc-info-section label {
+  display: block;
+  font-weight: 600;
+  margin-top: 1rem;
+  color: #00ec87;
+}
+
+.vc-info-section p,
+.vc-info-section a {
+  margin: 4px 0 0 0;
+  font-size: 0.95rem;
+  color: #dddddd;
+}
+
+.vc-info-section a {
+  text-decoration: underline;
+  color: #00ec87;
+  transition: color 0.3s;
+}
+
+.vc-info-section a:hover {
+  color: #00ffa1;
+}
+
+.vc-events-section {
+  margin-top: 3rem;
+}
+
+.vc-events-section h2 {
+  font-size: 1.4rem;
+  margin-bottom: 1rem;
+  color: #00ec87;
+}
+
+.vc-no-events {
+  color: #bbbbbb;
+  font-size: 0.95rem;
+}
+
+.vc-event-list {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.2rem;
+}
+
+.vc-event-item {
+  transition: transform 0.3s ease;
+}
+
+.vc-event-item:hover {
+  transform: scale(1.02);
+}
+
+.vc-event-link {
+  text-decoration: none;
+}

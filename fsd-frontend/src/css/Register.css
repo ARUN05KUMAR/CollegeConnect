@@ -1,0 +1,92 @@
+.register-page {
+  width: 100%;
+  max-width: 600px;
+  min-width: 300px;
+  margin: 60px auto;
+  padding: 30px;
+  background: linear-gradient(145deg, #1d1e30, #212236); /* Soft gradient */
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+  color: #ffffff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  overflow-x: hidden;
+  animation: fadeInUp 0.6s ease-out;
+  transition: transform 0.3s ease;
+}
+
+.register-page:hover {
+  transform: scale(1.01); /* Slight zoom on hover */
+}
+
+.register-page h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 28px;
+  color: #00ec87;
+  text-shadow: 0 0 8px rgba(0, 236, 135, 0.5);
+  animation: glowText 1.5s infinite alternate;
+}
+
+.register-page label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #ffffff;
+  font-size: 1rem;
+}
+
+.register-page select {
+  width: 100%;
+  padding: 12px;
+  font-size: 1rem;
+  background-color: #2e2f4b;
+  border: 1px solid #00ec87;
+  border-radius: 8px;
+  color: #ffffff;
+  margin-bottom: 20px;
+  transition: all 0.3s ease;
+  box-shadow: inset 0 0 0 transparent;
+}
+
+.register-page select:focus {
+  outline: none;
+  background-color: #383958;
+  border-color: #00ec87;
+  box-shadow: 0 0 6px rgba(0, 236, 135, 0.4);
+}
+
+.register-page select option {
+  background-color: #2e2f4b;
+  color: #ffffff;
+}
+
+.register-page p {
+  margin-top: 12px;
+  font-weight: bold;
+  font-size: 0.95rem;
+  color: #ff4b4b;
+}
+
+/* 🔄 Animations */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes glowText {
+  from { text-shadow: 0 0 8px rgba(0, 236, 135, 0.5); }
+  to { text-shadow: 0 0 16px rgba(0, 236, 135, 0.8); }
+}
+
+/* 📱 Responsive for Mobile */
+@media (max-width: 600px) {
+  .register-page {
+    margin: 20px;
+    padding: 20px;
+    min-width: auto;
+  }
+
+  .register-page h2 {
+    font-size: 1.6rem;
+  }
+}

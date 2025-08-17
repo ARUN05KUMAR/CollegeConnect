@@ -1,0 +1,207 @@
+/* Reset some defaults */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Root body, make sure full viewport height */
+body, html {
+  height: 100%;
+  background-color: #12131f; /* Dark background behind everything */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #fff;
+  transition: background-color 0.5s ease;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Main container below fixed header */
+/* Adjust padding-top to match your actual header height */
+.college-page-main {
+  display: flex;
+  height: calc(130vh - 100px); /* subtract header height */
+  width: 100vw;
+  margin: 0;
+  margin-top: 100px; /* push below header */
+  padding-top: 0;
+  background-color: #212236;
+  overflow: hidden;
+  border-radius: 0;
+  box-shadow: none;
+  transition: background-color 0.7s ease;
+
+  /* Add fade-in animation */
+  animation: fadeIn 2s ease forwards;
+}
+
+/* Left panel: Search + List */
+.college-list-container {
+  flex: 1;
+  max-width: 380px;
+  background-color: #1c1e2a;
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+  border-right: 2px solid #00ec87;
+  overflow: hidden;
+  transition: background-color 0.3s ease;
+}
+
+.college-list-container:hover {
+  background-color: #222538;
+}
+
+/* Search input */
+.college-searchbar {
+  padding: 10px 15px;
+  font-size: 1rem;
+  border-radius: 20px;
+  border: none;
+  outline: none;
+  margin-bottom: 1rem;
+  background-color: #2a2c3e;
+  color: #e0e0e0;
+  transition: background-color 0.3s ease, color 0.3s ease, box-shadow 0.3s ease;
+  cursor: text;
+}
+
+.college-searchbar::placeholder {
+  color: #6ee7b7;
+  font-style: italic;
+  transition: color 0.3s ease;
+}
+
+.college-searchbar:focus {
+  background-color: #00ec87;
+  color: #212236;
+  font-weight: 600;
+  box-shadow: 0 0 8px #00ec87cc;
+}
+
+/* List styling */
+.college-list-ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  overflow-y: auto;
+  flex-grow: 1;
+  scrollbar-width: thin;
+  scrollbar-color: #00ec87 transparent;
+  transition: scrollbar-color 0.3s ease;
+}
+
+.college-list-ul::-webkit-scrollbar {
+  width: 6px;
+  transition: background-color 0.3s ease;
+}
+
+.college-list-ul::-webkit-scrollbar-track {
+  background: transparent;
+  transition: background-color 0.3s ease;
+}
+
+.college-list-ul::-webkit-scrollbar-thumb {
+  background-color: #00ec87;
+  border-radius: 10px;
+  transition: background-color 0.3s ease;
+}
+
+.college-list-ul:hover::-webkit-scrollbar-thumb {
+  background-color: #00ff9d;
+}
+
+/* List item */
+.college-list-item {
+  padding: 12px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-bottom: 8px;
+  transition: background-color 0.25s ease, color 0.25s ease, transform 0.2s ease;
+  user-select: none;
+  will-change: transform;
+}
+
+.college-list-item:hover {
+  background-color: #00ec87;
+  color: #212236;
+  transform: scale(1.03);
+  box-shadow: 0 0 8px #00ec87bb;
+}
+
+/* Selected active item */
+.active-college {
+  background-color: #00c870;
+  color: #121212;
+  font-weight: 700;
+  box-shadow: 0 0 15px #00ec87cc;
+  transform: scale(1.05);
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+/* Right panel: college data view */
+.college-view-container {
+  flex: 2;
+  background-color: #272a3a;
+  padding: 1.5rem 2rem;
+  overflow-y: auto;
+  border-left: 2px solid #00ec87;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.3s ease;
+}
+
+.college-view-container:hover {
+  background-color: #2d3148;
+}
+
+/* Placeholder text when no college selected */
+.select-college-msg {
+  font-size: 1.3rem;
+  color: #6ee7b7;
+  font-style: italic;
+  text-align: center;
+  opacity: 0.8;
+  transition: opacity 0.3s ease;
+}
+
+/* When no colleges found in search */
+.no-colleges-msg {
+  color: #f87171;
+  font-weight: 600;
+  padding: 1rem;
+  text-align: center;
+  opacity: 0.9;
+  transition: opacity 0.3s ease;
+}
+
+/* Scrollbar for right panel */
+.college-view-container::-webkit-scrollbar {
+  width: 8px;
+  transition: background-color 0.3s ease;
+}
+
+.college-view-container::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.college-view-container::-webkit-scrollbar-thumb {
+  background-color: #00ec87;
+  border-radius: 10px;
+  transition: background-color 0.3s ease;
+}
+
+.college-view-container:hover::-webkit-scrollbar-thumb {
+  background-color: #00ff9d;
+}
